@@ -1,6 +1,5 @@
 package com.example.usermanager.controller;
 
-import com.example.usermanager.dto.CreateUserRequest;
 import com.example.usermanager.dto.UpdateUserRequest;
 import com.example.usermanager.dto.UserDTO;
 import com.example.usermanager.entity.User;
@@ -31,14 +30,6 @@ public class UserController {
     @GetMapping("/{id}")
     public ResponseEntity<UserDTO> getUser(@PathVariable Long id) {
         return ResponseEntity.ok(toDTO(userService.getUserById(id)));
-    }
-
-    @PostMapping
-    public ResponseEntity<UserDTO> createUser(@Valid @RequestBody CreateUserRequest request) {
-        User user = new User();
-        user.setName(request.getName());
-        user.setEmail(request.getEmail());
-        return ResponseEntity.status(201).body(toDTO(userService.createUser(user)));
     }
 
     @PutMapping("/{id}")

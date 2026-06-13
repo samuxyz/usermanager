@@ -2,7 +2,6 @@ package com.example.usermanager.controller;
 
 import com.example.usermanager.dto.AuthRequest;
 import com.example.usermanager.dto.RegisterRequest;
-import com.example.usermanager.dto.CreateUserRequest;
 import com.example.usermanager.dto.AuthResponse;
 import com.example.usermanager.service.AuthService;
 import jakarta.validation.Valid;
