@@ -10,6 +10,7 @@ A REST API built with Spring Boot for managing users and their documents.
 - PostgreSQL
 - Liquibase
 - Lombok
+- Logstash
 
 ## Prerequisites
 

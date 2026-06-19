@@ -10,7 +10,9 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 import io.swagger.v3.oas.annotations.security.SecurityRequirement;
+import lombok.extern.slf4j.Slf4j;
 
+@Slf4j
 @RestController
 @RequestMapping("/users")
 @RequiredArgsConstructor
@@ -24,6 +26,7 @@ public class UserController {
         List<UserDTO> users = userService.getAllUsers().stream()
             .map(this::toDTO)
             .toList();
+        log.info("Returned {} users", users.size());
         return ResponseEntity.ok(users);
     }
 
