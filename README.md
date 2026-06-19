@@ -11,6 +11,13 @@ A REST API built with Spring Boot for managing users and their documents.
 - Liquibase
 - Lombok
 - Logstash
+- Actuator
+
+### Test suites, packages & plugins
+
+- Spring Security Test
+- Junit Jupiter
+- Jacoco
 
 ## Prerequisites
 
