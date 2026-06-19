@@ -18,6 +18,7 @@ A REST API built with Spring Boot for managing users and their documents.
 - Spring Security Test
 - Junit Jupiter
 - Jacoco
+- Testcontainers
 
 ## Prerequisites
 
